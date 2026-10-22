@@ -1,0 +1,17 @@
+# Dependencies
+**/node_modules/
+node_modules/
+
+# Expo & Build
+**/.expo/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
